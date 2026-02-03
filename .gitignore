@@ -1,0 +1,74 @@
+# Данные (игнорируем файлы данных, так как они большие)
+train.csv
+test.csv
+sample_submission.csv
+
+# Результаты
+submission.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Выводы ноутбуков (бинарные данные внутри .ipynb)
+# Если хотите коммитить ноутбуки без выводов, используйте:
+# jupyter nbconvert --clear-output --to notebook notebook.ipynb
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Модели и pickle файлы
+*.pkl
+*.pickle
+*.model
+*.h5
+*.pt
+*.pth
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+temp/
+tmp/
